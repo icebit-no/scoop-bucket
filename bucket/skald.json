@@ -1,5 +1,5 @@
 {
-    "version": "0.1.2",
+    "version": "0.1.3",
     "description": "Norsk diktering på maskinen: hold høyre Ctrl, snakk, slipp. Talemodeller fra Nasjonalbiblioteket.",
     "homepage": "https://skald.icebit.app",
     "license": "MIT",
@@ -8,8 +8,8 @@
     },
     "architecture": {
         "64bit": {
-            "url": "https://github.com/icebit-no/skald/releases/download/v0.1.2/skald-0.1.2-windows-x86_64.zip",
-            "hash": "bd59a58c9700e8317107bf77b7df26603afc801a91712dbcacb2fa43716bd4d9"
+            "url": "https://github.com/icebit-no/skald/releases/download/v0.1.3/skald-0.1.3-windows-x86_64.zip",
+            "hash": "8adfaca9e607bdd71eca5e1a528baf1f7ff892241c7327e98e5e090eb86d1e8a"
         }
     },
     "bin": "skald.exe",
